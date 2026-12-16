@@ -1,0 +1,8 @@
+pandas>=2.2
+numpy
+matplotlib
+openpyxl
+statsmodels
+scikit-learn
+joblib
+jupyter
